@@ -8,10 +8,12 @@ import CompanyCard from '@/components/ui/CompanyCard';
 import LinkCard from '@/components/ui/LinkCard';
 import TrustBadges from '@/components/ui/TrustBadges';
 import LiveFeed from '@/components/ui/LiveFeed';
+import { useOpportunities } from '@/lib/useOpportunities';
+import { when } from '@/lib/opportunities';
 import PageTransition from '@/components/ui/PageTransition';
 import Feedback from '@/components/ui/Feedback';
 import {
-  scholarships,
+  currentScholarships,
   organizations,
   conferences,
   programs,
@@ -125,6 +127,13 @@ export default function ResourcesPage() {
   const [activeRegion, setActiveRegion] = useState<RegionFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [expanded, setExpanded] = useState<Record<string, boolean>>({});
+  const { items, checkedAt, now } = useOpportunities();
+  const daily = items.filter((item) =>
+    (activeCategory === 'all' || item.kind === activeCategory) &&
+    matchesSearch(searchQuery, item.title, item.source, item.description, item.kind) &&
+    (activeCost === 'all' || (activeCost === 'free' && (item.free || item.kind === 'scholarships'))) &&
+    (matchesRegion(activeRegion, item.region) || (activeRegion === 'US' && item.source === 'MPOWER'))
+  );
 
   function toggle(key: string) {
     setExpanded((prev) => ({ ...prev, [key]: !prev[key] }));
@@ -152,13 +161,13 @@ export default function ResourcesPage() {
 
   const filteredScholarships = useMemo(() => {
     // Scholarships are inherently free — any "paid" cost filter hides them entirely.
-    return scholarships.filter((s) => {
+    return currentScholarships(now).filter((s) => {
       if (!matchesSearch(searchQuery, s.name, s.description)) return false;
       if (activeCost === 'paid') return false;
       if (!matchesRegion(activeRegion, s.region)) return false;
       return true;
     });
-  }, [searchQuery, activeCost, activeRegion]);
+  }, [searchQuery, activeCost, activeRegion, now]);
 
   const undergradScholarships = useMemo(
     () => filteredScholarships.filter((s) => s.level === 'undergraduate'),
@@ -251,13 +260,13 @@ export default function ResourcesPage() {
   );
 
   const closingSoonScholarships = useMemo(() => {
-    return scholarships
+    return filteredScholarships
       .filter((s) => s.nextDeadline)
       .map((s) => ({ s, info: formatDeadlineDisplay(s.nextDeadline!) }))
       .filter(({ info }) => !info.isExpired)
       .sort((a, b) => a.info.daysLeft - b.info.daysLeft)
       .slice(0, 5);
-  }, []);
+  }, [filteredScholarships]);
 
   const stagger = {
     hidden: {},
@@ -366,6 +375,32 @@ export default function ResourcesPage() {
         </section>
 
         <motion.div variants={stagger} initial="hidden" animate="show">
+          {daily.length > 0 && checkedAt && (
+            <motion.section variants={fadeUp} id="opportunities" className="pb-10">
+              <SectionHeading
+                title="Student opportunities"
+                accent={`Sources checked ${new Date(checkedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`}
+              />
+              <div className="space-y-2.5">
+                {sliced(daily, 'daily').map((item) => (
+                  <a
+                    key={item.url + item.title}
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="card-white flex flex-col gap-2 p-5 transition-shadow hover:shadow-card-hover md:flex-row md:items-center md:justify-between"
+                  >
+                    <div>
+                      <h3 className="font-medium text-text-heading">{item.title}</h3>
+                      <p className="mt-1 text-sm text-text-secondary">{item.source} · {item.description}</p>
+                    </div>
+                    <span className="shrink-0 text-sm font-medium text-accent-primary">{when(item, now)}</span>
+                  </a>
+                ))}
+              </div>
+              <ShowMoreButton sectionKey="daily" total={daily.length} />
+            </motion.section>
+          )}
           {/* CLOSING SOON — only show when All categories selected */}
           {activeCategory === 'all' && closingSoonScholarships.length > 0 && (
             <motion.section variants={fadeUp} className="pb-10">
@@ -877,6 +912,7 @@ export default function ResourcesPage() {
           activeCost !== 'all' ||
           activeRegion !== 'all' ||
           searchQuery) &&
+          daily.length === 0 &&
           filteredScholarships.length === 0 &&
           filteredOrganizations.length === 0 &&
           filteredPrograms.length === 0 &&

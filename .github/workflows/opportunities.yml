@@ -28,7 +28,7 @@ jobs:
           cache: pip
           cache-dependency-path: scripts/research/requirements.txt
       - run: 'pip install --only-binary=:all: -r scripts/research/requirements.txt'
-      - run: node --test scripts/research/sources.test.mjs
+      - run: node --experimental-strip-types --test scripts/research/*.test.mjs
       - run: node scripts/research/daily.mjs
       - uses: actions/upload-artifact@v4
         with:

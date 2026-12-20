@@ -11,6 +11,13 @@ export interface Scholarship {
   region?: Region;
 }
 
+// SWE publishes separate tracks through the daily feed. Its old combined date is unreliable.
+export function currentScholarships(now: number) {
+  return scholarships.filter((s) =>
+    s.id !== 'swe-scholarships' && (!s.nextDeadline || Date.parse(s.nextDeadline) > now)
+  );
+}
+
 export interface Organization {
   id: string;
   name: string;

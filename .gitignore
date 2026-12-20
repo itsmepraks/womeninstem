@@ -1,5 +1,8 @@
 # Dependencies
 /node_modules
+/.pnpm-store/
+/opportunities.json
+/research-report.json
 /.pnp
 .pnp.js
 

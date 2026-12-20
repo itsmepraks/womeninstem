@@ -4,6 +4,8 @@ import Feedback from '@/components/ui/Feedback';
 import PathfinderExperience from '@/components/pathfinder/PathfinderExperience';
 import { pageMetadata } from '@/lib/seo';
 
+export const dynamic = 'force-dynamic';
+
 export const metadata: Metadata = {
   ...pageMetadata({
     title: 'STEM Pathfinder | Find Scholarships, Courses, and Communities',

@@ -6,7 +6,7 @@ import {
   mentorshipPlatforms,
   organizations,
   programs,
-  scholarships,
+  currentScholarships,
 } from '@/data/resources';
 import { getFreshness } from '@/lib/freshness';
 import { inferCostTag, scoreResourceQuality, slugifyResourceId } from '@/lib/resourceMetadata';
@@ -148,7 +148,7 @@ function programAudience(category: string, audience?: string): AudienceTag[] {
 
 export function getPathfinderCatalog(): PathfinderItem[] {
   const items = [
-    ...scholarships.map((scholarship) =>
+    ...currentScholarships(Date.now()).map((scholarship) =>
       itemFor({
         id: idFor('scholarship', scholarship.id),
         type: 'scholarship',

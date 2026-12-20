@@ -6,7 +6,7 @@ import Feedback from '@/components/ui/Feedback';
 import ResourceCard from '@/components/ui/ResourceCard';
 import TrustBadges from '@/components/ui/TrustBadges';
 import { pageMetadata } from '@/lib/seo';
-import { scholarships, programs } from '@/data/resources';
+import { currentScholarships, programs } from '@/data/resources';
 import { getCoursesByField } from '@/data/courses';
 import { getFreshness } from '@/lib/freshness';
 import { inferCostTag, slugifyResourceId } from '@/lib/resourceMetadata';
@@ -20,7 +20,10 @@ export const metadata: Metadata = {
   }),
 };
 
+export const dynamic = 'force-dynamic';
+
 export default function LearningPage() {
+  const scholarships = currentScholarships(Date.now());
   const bootcamps = programs.filter((p) => p.category === 'bootcamp').slice(0, 3);
   const coursesByField = getCoursesByField();
 
