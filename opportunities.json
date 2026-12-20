@@ -1,0 +1,247 @@
+{
+  "checkedAt": "2026-12-20T01:40:06.616Z",
+  "items": [
+    {
+      "source": "USEF Nepal",
+      "url": "https://usefnepal.org/fulbright/global-ugrad/",
+      "title": "Global Undergraduate Exchange Program 2027-28",
+      "kind": "programs",
+      "region": "Asia",
+      "description": "Nepal · Check citizenship, education and residency requirements with USEF Nepal.",
+      "deadline": "2027-01-11",
+      "cutoff": "2027-01-11T23:59:00-05:00"
+    },
+    {
+      "source": "Smart Cheli",
+      "url": "https://smartcheli.org.np/program/",
+      "title": "Smart Cheli workshops for girls",
+      "kind": "programs",
+      "region": "Asia",
+      "description": "Nepal · Explore coding and engineering workshops. Ask the organizer about current availability.",
+      "resource": true
+    },
+    {
+      "source": "MPOWER",
+      "url": "https://www.mpowerfinancing.com/scholarships/women-in-stem",
+      "title": "Women in STEM Scholarship",
+      "kind": "scholarships",
+      "region": "Americas",
+      "deadline": "2026-12-31",
+      "cutoff": "2026-12-31T23:59:00-05:00",
+      "description": "International students · Check the eligible schools, degree and visa requirements in the US or Canada."
+    },
+    {
+      "source": "USEF Nepal",
+      "url": "https://usefnepal.org/fulbright/ftea/",
+      "title": "Fulbright Teaching Excellence and Achievement Program 2027-2028",
+      "kind": "programs",
+      "region": "Asia",
+      "description": "Nepal · Check citizenship, education and residency requirements with USEF Nepal.",
+      "deadline": "2027-03-01",
+      "cutoff": "2027-03-01T23:59:00+05:45"
+    },
+    {
+      "source": "Devpost",
+      "url": "https://slayy-hacks.devpost.com/",
+      "title": "SLAY HACKS",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2026-12-25",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://syntax-summit.devpost.com/",
+      "title": "Syntax Summit",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-14",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "MPOWER",
+      "url": "https://www.mpowerfinancing.com/scholarships/global-citizen",
+      "title": "Global Citizen Scholarship",
+      "kind": "scholarships",
+      "region": "Americas",
+      "deadline": "2026-12-31",
+      "cutoff": "2026-12-31T23:59:00-05:00",
+      "description": "International students · Check the eligible schools, degree and visa requirements in the US or Canada."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://teens-in-ai.devpost.com/",
+      "title": "Teens in AI Global Challenge 2027",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-02-15",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://genhacks-open.devpost.com/",
+      "title": "GenHacks",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2026-12-26",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://hackout-branchout.devpost.com/",
+      "title": "HackOut! 2027",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-02-01",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "title": "Syntax Hacks 2026",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-17",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
+      "title": "Arbiter Hacks V1",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2026-12-21",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://cosmohacks.devpost.com/",
+      "title": "Cosmo Hacks 2026",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-18",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "title": "Open Agentic Web Challenge",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-11",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "title": "Nebius AI Builder Hackathon",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-03-11",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://code-for-humanity.devpost.com/",
+      "title": "Code for Humanity",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-15",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://innovart2027.devpost.com/",
+      "title": "InnovArt 2027: Art and Technology Hack Day",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-02",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://codegeist2026.devpost.com/",
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2026-12-22",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://pico-space-program.devpost.com/",
+      "title": "Build with AI - PICO Space Program",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-02-01",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "SWE",
+      "url": "https://swe.org/apply-for-a-swe-scholarship/",
+      "title": "SWE Emerging First Year Scholars",
+      "kind": "scholarships",
+      "region": "Global",
+      "opening": "2027-02-08",
+      "deadline": "2027-03-31",
+      "description": "Society of Women Engineers · Check degree accreditation and GPA requirements."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://twilio.devpost.com/",
+      "title": "Twilio Voice AI Hackathon",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-25",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://cloud9.devpost.com/",
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-12",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "SWE",
+      "url": "https://swe.org/apply-for-a-swe-scholarship/",
+      "title": "SWE Collegiate/Graduate Scholars",
+      "kind": "scholarships",
+      "region": "Global",
+      "deadline": "2027-02-01",
+      "description": "Society of Women Engineers · Check degree accreditation and GPA requirements."
+    },
+    {
+      "source": "MPOWER",
+      "url": "https://www.mpowerfinancing.com/scholarships/mba-scholarship",
+      "title": "MPOWER MBA Scholarship",
+      "kind": "scholarships",
+      "region": "Americas",
+      "deadline": "2026-12-31",
+      "cutoff": "2026-12-31T23:59:00-05:00",
+      "description": "International students · Check the eligible schools, degree and visa requirements in the US or Canada."
+    },
+    {
+      "source": "CERN",
+      "url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+      "title": "CERN Summer Student Programme 2027 (Member and Non-Member State)",
+      "kind": "programs",
+      "region": "Europe",
+      "deadline": "2027-01-21",
+      "cutoff": "2027-01-21T23:59:00+01:00",
+      "description": "Student research in Geneva · Check your field, semesters completed and previous CERN placements."
+    },
+    {
+      "source": "CERN",
+      "url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
+      "title": "CERN OPENLAB Summer Student Programme 2027",
+      "kind": "programs",
+      "region": "Europe",
+      "deadline": "2027-01-21",
+      "cutoff": "2027-01-21T23:59:00+01:00",
+      "description": "Student research in Geneva · Check your field, semesters completed and previous CERN placements."
+    }
+  ]
+}
