@@ -46,13 +46,14 @@ function daysUntil(isoDate: string): number {
 export function formatDeadlineDisplay(isoDate: string): { label: string; daysLeft: number; isExpired: boolean } {
   const days = daysUntil(isoDate);
   const target = new Date(isoDate);
-  const monthLabel = MONTH_NAMES[target.getMonth()];
-  const day = target.getDate();
-  const year = target.getFullYear();
+  // A YYYY-MM-DD scholarship deadline has no time zone. Keep its calendar date everywhere.
+  const monthLabel = MONTH_NAMES[target.getUTCMonth()];
+  const day = target.getUTCDate();
+  const year = target.getUTCFullYear();
 
   return {
     label: `${monthLabel} ${day}, ${year}`,
     daysLeft: days,
-    isExpired: days < 0,
+    isExpired: days <= 0,
   };
 }
