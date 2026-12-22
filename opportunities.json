@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T05:35:13.726Z",
+  "checkedAt": "2026-12-22T06:42:11.659Z",
   "items": [
     {
       "source": "USEF Nepal",
@@ -60,11 +60,20 @@
     },
     {
       "source": "Devpost",
-      "url": "https://inceptrix-hackathon.devpost.com/",
-      "title": "Inceptrix 3.0",
+      "url": "https://teens-in-ai.devpost.com/",
+      "title": "Teens in AI Global Challenge 2027",
       "region": "Global",
       "kind": "hackathons",
-      "deadline": "2026-12-24",
+      "deadline": "2027-02-15",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://genhacks-open.devpost.com/",
+      "title": "GenHacks",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2026-12-26",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -79,24 +88,6 @@
     },
     {
       "source": "Devpost",
-      "url": "https://genhacks-open.devpost.com/",
-      "title": "GenHacks",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2026-12-26",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
-      "url": "https://teens-in-ai.devpost.com/",
-      "title": "Teens in AI Global Challenge 2027",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-02-15",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
       "url": "https://cosmohacks.devpost.com/",
       "title": "Cosmo Hacks 2026",
       "region": "Global",
@@ -106,11 +97,11 @@
     },
     {
       "source": "Devpost",
-      "url": "https://syntax-hacks-2026.devpost.com/",
-      "title": "Syntax Hacks 2026",
+      "url": "https://inceptrix-hackathon.devpost.com/",
+      "title": "Inceptrix 3.0",
       "region": "Global",
       "kind": "hackathons",
-      "deadline": "2027-01-17",
+      "deadline": "2026-12-24",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -124,15 +115,6 @@
     },
     {
       "source": "Devpost",
-      "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "title": "Nebius AI Builder Hackathon",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-03-11",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
       "url": "https://cognizant-agenticweb.devpost.com/",
       "title": "Open Agentic Web Challenge",
       "region": "Global",
@@ -142,29 +124,11 @@
     },
     {
       "source": "Devpost",
-      "url": "https://codegeist2026.devpost.com/",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "title": "Syntax Hacks 2026",
       "region": "Global",
       "kind": "hackathons",
-      "deadline": "2026-12-22",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
-      "url": "https://code-for-humanity.devpost.com/",
-      "title": "Code for Humanity",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-01-15",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
-      "url": "https://pico-space-program.devpost.com/",
-      "title": "Build with AI - PICO Space Program",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-02-01",
+      "deadline": "2027-01-17",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -174,6 +138,24 @@
       "region": "Global",
       "kind": "hackathons",
       "deadline": "2027-01-02",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "title": "Nebius AI Builder Hackathon",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-03-11",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://code-for-humanity.devpost.com/",
+      "title": "Code for Humanity",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-15",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -194,6 +176,15 @@
       "opening": "2027-02-08",
       "deadline": "2027-03-31",
       "description": "Society of Women Engineers · Check degree accreditation and GPA requirements."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://pico-space-program.devpost.com/",
+      "title": "Build with AI - PICO Space Program",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-02-01",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
       "source": "Devpost",
@@ -225,8 +216,8 @@
     },
     {
       "source": "CERN",
-      "url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
-      "title": "CERN OPENLAB Summer Student Programme 2027",
+      "url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+      "title": "CERN Summer Student Programme 2027 (Member and Non-Member State)",
       "kind": "programs",
       "region": "Europe",
       "deadline": "2027-01-21",
@@ -235,8 +226,8 @@
     },
     {
       "source": "CERN",
-      "url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
-      "title": "CERN Summer Student Programme 2027 (Member and Non-Member State)",
+      "url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
+      "title": "CERN OPENLAB Summer Student Programme 2027",
       "kind": "programs",
       "region": "Europe",
       "deadline": "2027-01-21",
