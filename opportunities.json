@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T05:59:48.118Z",
+  "checkedAt": "2026-12-25T05:57:26.962Z",
   "items": [
     {
       "source": "USEF Nepal",
@@ -12,6 +12,15 @@
       "cutoff": "2027-01-11T23:59:00-05:00"
     },
     {
+      "source": "Smart Cheli",
+      "url": "https://smartcheli.org.np/program/",
+      "title": "Smart Cheli workshops for girls",
+      "kind": "programs",
+      "region": "Asia",
+      "description": "Nepal · Explore coding and engineering workshops. Ask the organizer about current availability.",
+      "resource": true
+    },
+    {
       "source": "USEF Nepal",
       "url": "https://usefnepal.org/fulbright/ftea/",
       "title": "Fulbright Teaching Excellence and Achievement Program 2027-2028",
@@ -20,15 +29,6 @@
       "description": "Nepal · Check citizenship, education and residency requirements with USEF Nepal.",
       "deadline": "2027-03-01",
       "cutoff": "2027-03-01T23:59:00+05:45"
-    },
-    {
-      "source": "Smart Cheli",
-      "url": "https://smartcheli.org.np/program/",
-      "title": "Smart Cheli workshops for girls",
-      "kind": "programs",
-      "region": "Asia",
-      "description": "Nepal · Explore coding and engineering workshops. Ask the organizer about current availability.",
-      "resource": true
     },
     {
       "source": "MPOWER",
@@ -42,11 +42,11 @@
     },
     {
       "source": "Devpost",
-      "url": "https://slayy-hacks.devpost.com/",
-      "title": "SLAY HACKS",
+      "url": "https://hackthefashion-global-26.devpost.com/",
+      "title": "HackTheFashion Global'26",
       "region": "Global",
       "kind": "hackathons",
-      "deadline": "2026-12-25",
+      "deadline": "2027-01-21",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -97,24 +97,6 @@
     },
     {
       "source": "Devpost",
-      "url": "https://cosmohacks.devpost.com/",
-      "title": "Cosmo Hacks 2026",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-01-18",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
-      "url": "https://cognizant-agenticweb.devpost.com/",
-      "title": "Open Agentic Web Challenge",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-01-11",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
       "url": "https://syntax-hacks-2026.devpost.com/",
       "title": "Syntax Hacks 2026",
       "region": "Global",
@@ -124,11 +106,29 @@
     },
     {
       "source": "Devpost",
-      "url": "https://code-for-humanity.devpost.com/",
-      "title": "Code for Humanity",
+      "url": "https://cosmohacks.devpost.com/",
+      "title": "Cosmo Hacks 2026",
       "region": "Global",
       "kind": "hackathons",
-      "deadline": "2027-01-15",
+      "deadline": "2027-01-18",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "title": "Nebius AI Builder Hackathon",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-03-11",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "title": "Open Agentic Web Challenge",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-11",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -151,29 +151,11 @@
     },
     {
       "source": "Devpost",
-      "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "title": "Nebius AI Builder Hackathon",
+      "url": "https://code-for-humanity.devpost.com/",
+      "title": "Code for Humanity",
       "region": "Global",
       "kind": "hackathons",
-      "deadline": "2027-03-11",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
-      "url": "https://twilio.devpost.com/",
-      "title": "Twilio Voice AI Hackathon",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-01-25",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
-      "url": "https://pico-space-program.devpost.com/",
-      "title": "Build with AI - PICO Space Program",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-02-01",
+      "deadline": "2027-01-15",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -187,13 +169,22 @@
       "description": "Society of Women Engineers · Check degree accreditation and GPA requirements."
     },
     {
-      "source": "SWE",
-      "url": "https://swe.org/apply-for-a-swe-scholarship/",
-      "title": "SWE Collegiate/Graduate Scholars",
-      "kind": "scholarships",
+      "source": "Devpost",
+      "url": "https://pico-space-program.devpost.com/",
+      "title": "Build with AI - PICO Space Program",
       "region": "Global",
+      "kind": "hackathons",
       "deadline": "2027-02-01",
-      "description": "Society of Women Engineers · Check degree accreditation and GPA requirements."
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://twilio.devpost.com/",
+      "title": "Twilio Voice AI Hackathon",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-25",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
       "source": "Devpost",
@@ -205,6 +196,15 @@
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
+      "source": "SWE",
+      "url": "https://swe.org/apply-for-a-swe-scholarship/",
+      "title": "SWE Collegiate/Graduate Scholars",
+      "kind": "scholarships",
+      "region": "Global",
+      "deadline": "2027-02-01",
+      "description": "Society of Women Engineers · Check degree accreditation and GPA requirements."
+    },
+    {
       "source": "MPOWER",
       "url": "https://www.mpowerfinancing.com/scholarships/mba-scholarship",
       "title": "MPOWER MBA Scholarship",
@@ -213,6 +213,15 @@
       "deadline": "2026-12-31",
       "cutoff": "2026-12-31T23:59:00-05:00",
       "description": "International students · Check the eligible schools, degree and visa requirements in the US or Canada."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://perceive-drawing-challenge.devpost.com/",
+      "title": "Global Perceive Drawing Challenge",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2026-12-26",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
       "source": "CERN",
