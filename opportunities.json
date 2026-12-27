@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T05:49:35.437Z",
+  "checkedAt": "2026-12-27T05:41:01.871Z",
   "items": [
     {
       "source": "USEF Nepal",
@@ -12,15 +12,6 @@
       "cutoff": "2027-01-11T23:59:00-05:00"
     },
     {
-      "source": "Smart Cheli",
-      "url": "https://smartcheli.org.np/program/",
-      "title": "Smart Cheli workshops for girls",
-      "kind": "programs",
-      "region": "Asia",
-      "description": "Nepal · Explore coding and engineering workshops. Ask the organizer about current availability.",
-      "resource": true
-    },
-    {
       "source": "MPOWER",
       "url": "https://www.mpowerfinancing.com/scholarships/women-in-stem",
       "title": "Women in STEM Scholarship",
@@ -29,6 +20,15 @@
       "deadline": "2026-12-31",
       "cutoff": "2026-12-31T23:59:00-05:00",
       "description": "International students · Check the eligible schools, degree and visa requirements in the US or Canada."
+    },
+    {
+      "source": "Smart Cheli",
+      "url": "https://smartcheli.org.np/program/",
+      "title": "Smart Cheli workshops for girls",
+      "kind": "programs",
+      "region": "Asia",
+      "description": "Nepal · Explore coding and engineering workshops. Ask the organizer about current availability.",
+      "resource": true
     },
     {
       "source": "USEF Nepal",
@@ -68,22 +68,12 @@
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
-      "source": "MPOWER",
-      "url": "https://www.mpowerfinancing.com/scholarships/global-citizen",
-      "title": "Global Citizen Scholarship",
-      "kind": "scholarships",
-      "region": "Americas",
-      "deadline": "2026-12-31",
-      "cutoff": "2026-12-31T23:59:00-05:00",
-      "description": "International students · Check the eligible schools, degree and visa requirements in the US or Canada."
-    },
-    {
       "source": "Devpost",
-      "url": "https://hackout-branchout.devpost.com/",
-      "title": "HackOut! 2027",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
       "region": "Global",
       "kind": "hackathons",
-      "deadline": "2027-02-01",
+      "deadline": "2027-01-06",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -96,22 +86,14 @@
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
-      "source": "Devpost",
-      "url": "https://syntax-hacks-2026.devpost.com/",
-      "title": "Syntax Hacks 2026",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-01-17",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
-      "url": "https://cosmohacks.devpost.com/",
-      "title": "Cosmo Hacks 2026",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-01-18",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
+      "source": "MPOWER",
+      "url": "https://www.mpowerfinancing.com/scholarships/global-citizen",
+      "title": "Global Citizen Scholarship",
+      "kind": "scholarships",
+      "region": "Americas",
+      "deadline": "2026-12-31",
+      "cutoff": "2026-12-31T23:59:00-05:00",
+      "description": "International students · Check the eligible schools, degree and visa requirements in the US or Canada."
     },
     {
       "source": "Devpost",
@@ -120,6 +102,15 @@
       "region": "Global",
       "kind": "hackathons",
       "deadline": "2027-03-11",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://hackout-branchout.devpost.com/",
+      "title": "HackOut! 2027",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-02-01",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -133,11 +124,11 @@
     },
     {
       "source": "Devpost",
-      "url": "https://learn-specs.devpost.com/",
-      "title": "Learn AR with SPECS",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "title": "Syntax Hacks 2026",
       "region": "Global",
       "kind": "hackathons",
-      "deadline": "2027-01-25",
+      "deadline": "2027-01-17",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -151,11 +142,38 @@
     },
     {
       "source": "Devpost",
+      "url": "https://cosmohacks.devpost.com/",
+      "title": "Cosmo Hacks 2026",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-18",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
       "url": "https://innovart2027.devpost.com/",
       "title": "InnovArt 2027: Art and Technology Hack Day",
       "region": "Global",
       "kind": "hackathons",
       "deadline": "2027-01-02",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://learn-specs.devpost.com/",
+      "title": "Learn AR with SPECS",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-25",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://pico-space-program.devpost.com/",
+      "title": "Build with AI - PICO Space Program",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-02-01",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -167,15 +185,6 @@
       "opening": "2027-02-08",
       "deadline": "2027-03-31",
       "description": "Society of Women Engineers · Check degree accreditation and GPA requirements."
-    },
-    {
-      "source": "Devpost",
-      "url": "https://pico-space-program.devpost.com/",
-      "title": "Build with AI - PICO Space Program",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-02-01",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
       "source": "Devpost",
