@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T07:02:30.662Z",
+  "checkedAt": "2026-12-30T06:18:05.502Z",
   "items": [
     {
       "source": "USEF Nepal",
@@ -10,6 +10,15 @@
       "description": "Nepal · Check citizenship, education and residency requirements with USEF Nepal.",
       "deadline": "2027-01-11",
       "cutoff": "2027-01-11T23:59:00-05:00"
+    },
+    {
+      "source": "Smart Cheli",
+      "url": "https://smartcheli.org.np/program/",
+      "title": "Smart Cheli workshops for girls",
+      "kind": "programs",
+      "region": "Asia",
+      "description": "Nepal · Explore coding and engineering workshops. Ask the organizer about current availability.",
+      "resource": true
     },
     {
       "source": "MPOWER",
@@ -33,20 +42,20 @@
     },
     {
       "source": "Devpost",
-      "url": "https://hackthecure.devpost.com/",
-      "title": "HackTheCure",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-01-03",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
       "url": "https://hackrise-26.devpost.com/",
       "title": "HACKRISE'26",
       "region": "Global",
       "kind": "hackathons",
       "deadline": "2027-01-31",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://hackthecure.devpost.com/",
+      "title": "HackTheCure",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-03",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
@@ -124,20 +133,20 @@
     },
     {
       "source": "Devpost",
-      "url": "https://cognizant-agenticweb.devpost.com/",
-      "title": "Open Agentic Web Challenge",
-      "region": "Global",
-      "kind": "hackathons",
-      "deadline": "2027-01-11",
-      "description": "Online hackathon · Check the age, country and team rules before entering."
-    },
-    {
-      "source": "Devpost",
       "url": "https://12-days-of-ai.devpost.com/",
       "title": "12 days of AI",
       "region": "Global",
       "kind": "hackathons",
       "deadline": "2027-01-14",
+      "description": "Online hackathon · Check the age, country and team rules before entering."
+    },
+    {
+      "source": "Devpost",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "title": "Open Agentic Web Challenge",
+      "region": "Global",
+      "kind": "hackathons",
+      "deadline": "2027-01-11",
       "description": "Online hackathon · Check the age, country and team rules before entering."
     },
     {
